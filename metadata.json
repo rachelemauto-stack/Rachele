@@ -1,0 +1,8 @@
+{
+  "name": "RACHELEUGC Portfolio",
+  "description": "Portfolio professionale per Rachele, UGC Creator e Content Creator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
